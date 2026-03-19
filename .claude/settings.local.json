@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/**)",
+      "Bash(powershell -Command \"(Get-Item ''c:\\Users\\Ricky\\Desktop\\amor\\index.html'').Length / 1MB\")",
+      "Bash(node extract-images.js)",
+      "Bash(node fix-html.js)",
+      "Bash(powershell -Command \"(Get-Item ''c:\\Users\\Ricky\\Desktop\\amor\\index-optimized.html'').Length / 1KB\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
